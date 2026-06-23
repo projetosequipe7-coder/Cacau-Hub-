@@ -1,0 +1,301 @@
+html{
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: rgb(255, 255, 255);
+}
+* {
+    outline: 1px solid rgba(255, 2, 2, 0);
+}
+header {
+    display: flex;
+    align-items: center;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    margin-left: 27%;
+}
+.linhalink {
+    text-decoration: none;
+    position: relative;
+    z-index: 9999;
+}
+.hubblack {
+    width: 70px;
+    height: auto;
+}
+.paginas {
+    color: black;
+    font-family: monospace;
+    font-size: 15px;
+    margin: 20px;
+    margin-top: 10px;
+}
+.topo {
+    background-color: rgb(250, 215, 215);
+    background-image: linear-gradient(to bottom right, rgb(253, 195, 195), rgb(188, 187, 187));
+    width: 100%;
+    height: auto;
+    display: flex;
+}
+.conteudo-do-topo {
+    padding: 20px;
+}
+.conteudo-do-topo, .imagem-topo {
+    margin: 0 0 0 10%;
+}
+.h1 {
+    text-shadow: 10px 10px 20px rgb(124, 124, 124);
+    font-size: 80px;
+    margin: 0 0 5% 0;
+}
+.h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    margin: 5% 0 0 4%;
+}
+.h4 {
+    font-family: arial;
+    font-size: 20px;
+    margin: -2% 0 0 0;
+}
+.p1-topo {
+    font-family: arial;
+    font-size: 14px;
+    margin: 10% 0 0 0;
+}
+.botoes {
+    display: flex;
+    justify-content: center;
+    margin: 10% 0 0 0;
+}
+.botao {
+    background-color: rgb(54, 0, 0);
+    box-shadow: 0px 10px 20px rgb(124, 124, 124);
+    border-radius: 10px;
+    width: 170px;
+    height: 50px;
+    margin: 0 5% 0 5%;
+}
+.texto-botao {
+    color: white;
+    text-align: center;
+}
+.p2-topo {
+    font-family: arial;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 10% 0 0 0;
+}
+.moca {
+    margin: 2% 0 0 10%;
+}
+.p3-meio {
+    font-family: arial;
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+}
+.caixa-cards {
+    display: flex;
+    justify-content: center;
+}
+.card-1 {
+    border: 5px solid #fde7d5;
+    border-radius: 10px;
+    box-shadow: 0px 10px 20px rgb(124, 124, 124);
+    height: 300px;
+    width: 250px;
+    margin: 20px;
+}
+.icone-cards {
+    margin: 10% 0 0 32%;
+}
+.titulo-cards {
+    font-family: arial;
+    font-size: 20px;
+    text-align: center;
+}
+.descricao-cards {
+    font-family: arial;
+    text-align: center;
+    font-size: 12px;
+    margin: -6% 0 0 0;
+}
+.botao-cards {
+    border: 4px solid #fde7d5;
+    border-radius: 8px;
+    width: 160px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10% 0 0 15%;
+    
+}
+.p-ver-cards {
+    font-family: arial;
+    font-weight: bold;
+    color: rgb(54, 0, 0);
+}
+#cursos {
+    color: rgb(92, 0, 0);
+}
+#horarios {
+    color: rgb(199, 131, 72);
+}
+#boletim {
+    color: rgb(161, 75, 0);
+}
+#mapa {
+    color: rgb(164, 1, 1);
+}
+.caixa-cards-2 {
+    display: flex;
+    justify-content: center;
+    background-color: #fde7d5;
+    border-radius: 20px;
+    width: 85%;
+    margin: 4% 0 0 7.5%;
+}
+.card-2 {
+    box-shadow: 0px 10px 20px rgb(124, 124, 124);
+    border-radius: 20px;
+    height: 350px;
+    width: 300px;
+    margin: 40px;
+}
+#escola {
+    background-color: #ffa297;
+}
+#alvo {
+    background-color: #f8ede4;
+}
+#cacau-hub {
+    background-color: #c6c6c6;
+}
+.icone-cards-2 {
+    margin: 2% 0 0 2%;
+}
+#pc {
+    width: 90px;
+    height: auto;
+}
+.titulo-cards-2 {
+    font-family: arial;
+    font-size: 25px;
+}
+.img-e-texto-cards-2 {
+    display: flex;
+}
+.descricao-cards-2 {
+    font-family: arial;
+    text-align: center;
+    font-size: 20px;
+    width: 90%;
+    height: auto;
+    margin: 10% 0 0 5%;
+}
+#cor--texto-escola {
+    color: rgb(92, 0, 0);
+}
+#cor-texto-alvo {
+    color: rgb(199, 131, 72);
+}
+#cor-texto-cacau-hub {
+    color: rgb(98, 98, 98);
+}
+.abaixo-dos-cards {
+    display: flex;
+    justify-content: center;
+    margin: 2% 0 0 0;
+}
+.caixa-semi-final {
+    background-color: rgb(54, 0, 0);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    width: 85%;
+    height: 150px;
+}
+.caixas {
+    background-color: rgba(54, 0, 0, 0);
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+#caixa-estudantes {
+    margin-left: -2%;
+}
+.titulo-e-descricao {
+    margin: -6% 0 0 5%;
+}
+.titulos-caixas {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    margin-top: 0%;
+}
+.descricao-caixa {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    margin: -2% 0 0 0;
+}
+.final {
+    background-color: rgb(54, 0, 0);
+    margin-top: 4%;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+}
+.caixa-final {
+    background-color: rgba(178, 20, 20, 0);
+    width: 400px;
+    margin: 5%;
+}
+.cacau-hub-final {
+    margin-left: 18%;
+}
+.p4-final {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+.titulos-final {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    margin: 0;
+}
+.icone-e-texto-final {
+    display: flex;
+    margin: 8% 0 0 0;
+}
+.icone-final {
+    width: auto;
+    height: 30px;
+}
+#caixa-contato {
+    margin-top:  10px;
+}
+#local-final {
+    margin: 3% 0 0 0;
+    height: 30px;
+    width: auto;
+}
+#insta-texto-final {
+    margin-left: 8px;
+}
+.texto-final {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+    margin: 3% 0 0 3%;
+}
+.eetepaimg {
+    margin-top: 8px;
+}

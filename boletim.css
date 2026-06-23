@@ -1,0 +1,423 @@
+/*1. CONFIGURAÇÕES GERAIS E CORES*/
+body {
+    margin: 0px;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #fffefc;
+    line-height: 1.5;
+}
+
+h1, h2, p, h3, nav a,  details, summary {
+    font-family: 'Lato', sans-serif;
+}
+
+.branco { color: white; }
+.black { color: black; }
+.cor { color: #71040f; }
+.cinquenta { font-size: 50px; }
+.vinteedois {font-size: 22px;}
+.forte {font-weight: 900;}
+
+/*2. MENU / CABEÇALHO E LOGO*/
+.cabecalho {
+    background-color: #fffefc;
+    padding: 15px 400px 10px 60px; /* Dá espaço nas laterais para não colar nas bordas da tela */
+}
+
+nav { 
+    display: flex;
+    justify-content: space-between; /* MÁGICA: Joga o logo para a esquerda e a caixa de links para a direita */
+    align-items: center; 
+}
+
+nav img {
+    height: 60px; /* Altura do logo elegante */
+    width: auto;
+}
+
+/* NOVA CLASSE: Controla o bloco das palavras junto */
+.links-menu {
+    display: flex;
+    gap: 50px; /* Altere este número para aumentar ou diminuir o espaço entre as palavras */
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500; /* Letra levemente mais marcadinha igual ao Canva */
+}
+
+.palavra-com-icone {
+    display: flex;          /* Força a imagem e o texto a ficarem lado a lado */
+    align-items: center;    /* Alinha os dois no meio vertical (para nenhum ficar torto) */
+    gap: 8px;               /* Cria o espacinho em branco entre a imagem e a palavra */
+}
+
+.palavra-com-icone img {
+    height: 18px;           /* Controla a altura da imagem para combinar com o tamanho da palavra */
+    width: auto;            /* Mantém a imagem na proporção certa, sem amassar */
+    flex-shrink: 0 !important; /* CORRIGIDO: Impede o Flexbox de esmagar a imagem até ela sumir */
+}
+
+
+/*3. BANNER PRINCIPAL (TOPO MARROM)*/
+.caixatitulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #3c0000;
+    padding: 20px 90px;
+    gap: 20px;
+}
+
+.texto {
+    position: relative;
+    bottom: 10px;
+} 
+
+.texto-banner {
+    flex: 1;
+    max-width: 450px;
+}
+
+/*4. ESTRUTURA DOS PASSOS (COMPUTADOR)*/
+.caixacorpo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 50px 10px 50px;
+    gap: 10px;
+}
+
+.passo-esquerda { flex-direction: row; }
+.passo-direita { flex-direction: row-reverse; }
+
+.conteudo-texto {
+    flex: 1;
+    max-width: 450px;
+    position: relative;
+    left: 20px;
+    
+}
+
+.topo-passo {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 5px;
+}
+
+.circulo { 
+    width: 60px;
+    height: 60px;
+    background-color: #3c0000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 900;
+    font-size: 30px;
+    font-family: 'Lato', sans-serif;
+}
+
+.linha {
+    display: inline-block;
+    border: 2px solid #71040f;
+    border-radius: 20px;
+    padding: 8px 66px;
+    margin-top: 12px;
+}
+
+/*5. SETAS INTERNAS DO MEIO (COMPUTADOR)*/
+.container-seta {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    min-width: 100px;
+}
+
+.seta-pontilhada {
+    width: 20%;
+    height: 0;
+    border-top: 3px dashed #6b0000;
+    position: relative;
+}
+
+/* Pontinha da seta para a direita (Passo 1) */
+.passo-esquerda .seta-pontilhada::after {
+    content: "";
+    position: absolute;
+    right: -6px;
+    top: -7px;
+    border-left: 10px solid #6b0000;
+    border-top: 6px solid transparent;
+    border-bottom: 8px solid transparent;
+}
+
+
+/*6. SISTEMA DE LINHAS EM "L" AJUSTADO (COMPUTADOR)*/
+
+/* --- CONFIGURAÇÃO PASSO 1 (ESQUERDA) --- */
+.passo-esquerda .conteudo-texto {
+    padding-left: 120px;
+}
+
+.passo-esquerda .conteudo-texto .topo-passo .circulo {
+    position: absolute;
+    left: 15px;
+    top: 5px;
+    z-index: 2;
+}
+
+/* Linha vertical descendo do círculo 1 */
+.passo-esquerda .conteudo-texto::before {
+    content: "";
+    position: absolute;
+    left: 45px;    
+    top: 50px;    
+    width: 0;
+    height: 135px; 
+    border-left: 3px dashed #6b0000;
+}
+
+/* Curva horizontal embaixo do botão 1 */
+.passo-esquerda .conteudo-texto::after {
+    content: "";
+    position: absolute;
+    left: 46px;   
+    top: 188px;   
+    width: 45px;  
+    border-top: 3px dashed #6b0000;
+}
+
+.passo-esquerda .imagens {
+    position: relative;
+    left: 0px;
+}
+
+/*CONTROLE LIVRE E INDEPENDENTE: REGRAS DO PASSO 1*/
+/* 1. Mude o comprimento da linha vertical apenas no Passo 1 */
+.passo-1 .conteudo-texto::before {
+    height: 135px !important; /* Altere este número para a linha descer mais ou menos */
+}
+
+/* 2. Mude a altura e largura da linha horizontal apenas no Passo 1 */
+.passo-1 .conteudo-texto::after {
+    top: 188px !important;    /* Altere este número para subir ou descer a linha horizontal */
+    width: 45px !important;   /* Altere este número para esticar ou encolher a linha horizontal */
+}
+
+
+/*CONTROLE LIVRE E INDEPENDENTE: REGRAS DO PASSO 3*/
+
+/* 3. Mude o comprimento da linha vertical apenas no Passo 3 */
+.passo-3 .conteudo-texto::before {
+    height: 120px !important; /* Altere este número para fazer a linha passar por baixo de todo o texto */
+}
+
+/* 4. Mude a altura e largura da linha horizontal apenas no Passo 3 */
+.passo-3 .conteudo-texto::after {
+    top: 172px !important;    /* Altere este número para emendar certinho com o fim da linha vertical de cima */
+    width: 420px !important;  /* Altere este número para esticar a linha até onde você quiser na direita! */
+}
+
+
+/* --- CONFIGURAÇÃO PASSO 2 (DIREITA) --- */
+.passo-direita .conteudo-texto {
+    padding-left: 120px;
+    padding-right: 0px;
+    position: relative !important;
+}
+
+.passo-direita .conteudo-texto .topo-passo {
+    flex-direction: row !important; 
+}
+
+.passo-direita .conteudo-texto .topo-passo .circulo {
+    position: absolute;
+    left: 15px; 
+    top: 5px;
+    z-index: 2;
+}
+
+.passo-direita .imagens  {
+    position: relative;
+    right: 70px;
+}
+
+/*TODAS AS 4 LINHAS E A SETA PRONTAS, ALINHADAS E SEPARADAS*/
+
+/* [LINHA 1] - VERTICAL QUE DESCE DO NÚMERO 4 */
+#linha-vertical-1 {
+    position: absolute !important;
+    border-left: 3px dashed #6b0000 !important;
+    width: 0 !important;
+    
+    left: 45px !important;    
+    top: 55px !important;     
+    height: 100px !important; /* Tamanho da descida do 4 */
+}
+
+/* [LINHA 2] - HORIZONTAL DE BAIXO (A BASE) */
+#linha-horizontal-2 {
+    position: absolute !important;
+    border-top: 3px dashed #6b0000 !important;
+    height: 0 !important;
+    
+    left: -50px !important;   
+    top: 155px !important;    
+    width: 98px !important;   /* Comprimento do traço inferior */
+}
+
+/* [LINHA 3] - VERTICAL DO MEIO (A QUE SOBE) */
+#linha-vertical-3 {
+    position: absolute !important;
+    border-left: 3px dashed #6b0000 !important;
+    width: 0 !important;
+    
+    left: -50px !important;   
+    top: 85px !important;     
+    height: 70px !important;  /* Altura da subida do meio */
+}
+
+/* [LINHA 4] - HORIZONTAL DE CIMA (A QUE VAI ATÉ A TABELA) */
+#linha-horizontal-4 {
+    position: absolute !important;
+    border-top: 3px dashed #6b0000 !important;
+    height: 0 !important;
+    
+    left: -150px !important;  
+    top: 85px !important;     
+    width: 100px !important;  /* Comprimento do traço superior */
+}
+
+/* [PEÇA 5] - A SETINHA PRETA PURA (NA PONTA DA LINHA 4) */
+#seta-independente {
+    position: absolute !important;
+    color: #6b0000 !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    border: none !important;
+    width: auto !important;
+    height: auto !important;
+    
+    left: -156px !important;  /* Posição horizontal da seta */
+    top: 77px !important;     /* Posição vertical da seta */
+}
+
+
+/*REGRAS EXCLUSIVAS PARA AS LINHAS DO PASSO 2*/
+
+/* [LINHA 1 - PASSO 2] */
+#p2-linha-vertical-1 {
+    position: absolute !important;
+    border-left: 3px dashed #6b0000 !important;
+    width: 0 !important;
+    left: 45px !important;    
+    top: 55px !important;     
+    height: 100px !important; 
+}
+
+/* [LINHA 2 - PASSO 2] */
+#p2-linha-horizontal-2 {
+    position: absolute !important;
+    border-top: 3px dashed #6b0000 !important;
+    height: 0 !important;
+    left: -50px !important;   
+    top: 155px !important;    
+    width: 98px !important;   
+}
+
+/* [LINHA 3 - PASSO 2] */
+#p2-linha-vertical-3 {
+    position: absolute !important;
+    border-left: 3px dashed #6b0000 !important;
+    width: 0 !important;
+    left: -50px !important;   
+    top: 85px !important;     
+    height: 70px !important;  
+}
+
+/* [LINHA 4 - PASSO 2] */
+#p2-linha-horizontal-4 {
+    position: absolute !important;
+    border-top: 3px dashed #6b0000 !important;
+    height: 0 !important;
+    left: -150px !important;  
+    top: 85px !important;     
+    width: 100px !important;  
+}
+
+/* [SETA - PASSO 2] */
+#p2-seta-independente {
+    position: absolute !important;
+    color: #6b0000 !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    border: none !important;
+    width: auto !important;
+    height: auto !important;
+    left: -156px !important;  
+    top: 77px !important;     
+}
+
+
+/* --- ELEMENTOS DE MÍDIA E RODAPÉ --- */
+.imagens {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.imagens img {
+    max-width: 100%;
+    height: auto;
+}
+
+.caixinha {
+    background-color: pink;
+    padding: 10px 100px 0px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 40px;
+}
+
+.blocodedoistextos {
+    background-color: #3c0000; 
+    display: flex; 
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 50px; 
+    padding: 30px 30px;  
+    color: white;
+    line-height: 1.4;
+    margin-top: 60px;
+    font-weight: 600;
+    text-align: justify;
+    padding-left: 80px;
+    
+
+} 
+
+.caixinhas {
+  display: block;
+  flex: 1; 
+  min-width: 250px; 
+  padding: 10px 0px;
+}
+
+.blocodoisduvidas {
+    margin-top: 60px;
+    padding-left: 200px;
+ 
+}
+
+
+

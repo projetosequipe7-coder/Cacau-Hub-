@@ -1,0 +1,173 @@
+/* =======================================================
+   1. CONFIGURAÇÕES GERAIS E CORES
+   ======================================================= */
+body {
+    margin: 0px;
+    padding: 0px;
+    min-height: 100vh;
+    background-color: #fffefc;
+    line-height: 1.5;
+}
+
+h1, h2, p,h2, h3, h4, nav a,  details, summary {
+    font-family: 'Lato', sans-serif;
+}
+
+.branco { color: white; }
+.black { color: black; }
+.cor { color: #71040f; }
+.cinquenta { font-size: 50px;}
+.cinquenta4 {font-size: 54px;}
+.vinte {font-size:20px;}
+.vinteedois {font-size: 22px;}
+.doze {font-size: 14px;}
+.forte {font-weight: 900;}
+
+/* =======================================================
+   2. MENU / CABEÇALHO E LOGO
+   ======================================================= */
+.cabecalho {
+    background-color: #fffefc;
+    padding: 15px 400px 10px 60px; /* Dá espaço nas laterais para não colar nas bordas da tela */
+}
+
+nav { 
+    display: flex;
+    justify-content: space-between; /* MÁGICA: Joga o logo para a esquerda e a caixa de links para a direita */
+    align-items: center; 
+}
+
+nav img {
+    height: 60px; /* Altura do logo elegante */
+    width: auto;
+}
+
+/* NOVA CLASSE: Controla o bloco das palavras junto */
+.links-menu {
+    display: flex;
+    gap: 50px; /* Altere este número para aumentar ou diminuir o espaço entre as palavras */
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500; /* Letra levemente mais marcadinha igual ao Canva */
+}
+
+.palavra-com-icone {
+    display: flex;          /* Força a imagem e o texto a ficarem lado a lado */
+    align-items: center;    /* Alinha os dois no meio vertical (para nenhum ficar torto) */
+    gap: 40px;               /* Cria o espacinho em branco entre a imagem e a palavra */
+}
+
+.palavra-com-icone img {
+    height: 100px;           /* Controla a altura da imagem para combinar com o tamanho da palavra */
+    width: auto;            /* Mantém a imagem na proporção certa, sem amassar */
+}
+
+.palavra-com-icone2 {
+    display: flex;          /* Força a imagem e o texto a ficarem lado a lado */
+    align-items: center;    /* Alinha os dois no meio vertical (para nenhum ficar torto) */
+    gap: 8px;  
+    position: relative;            /* Cria o espacinho em branco entre a imagem e a palavra */
+    top: 12px;
+    padding-right: 80px;
+}
+
+.palavra-com-icone2 img {
+    height: 40px;           /* Controla a altura da imagem para combinar com o tamanho da palavra */
+    width: auto;            /* Mantém a imagem na proporção certa, sem amassar */
+}
+
+
+/* =======================================================
+   3. BANNER PRINCIPAL (TOPO MARROM)
+   ======================================================= */
+.caixatitulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #3c0000;
+    padding: 20px 30px;
+    gap: 20px 90px;
+}
+
+.littlecaixa {
+    display:flex;
+    background-color: #f8ede4;
+    border-radius: 18px;
+    padding: 6px 30px;
+    gap: 1px;
+}
+
+.texto {
+    position: relative;
+    bottom: 6px;
+}
+
+.texto-banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 2px;
+    padding-top: 10px;
+    
+}
+
+.imagens {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.imagens img {
+    max-width: 100%;
+    height: auto;
+}
+
+.conteudo-texto {
+    position: relative;
+    bottom: 20px;
+    padding-left: 150px;
+    
+}
+
+.blocodedoistextos {
+    display: flex; 
+    justify-content: space-between;
+    gap: 20px; 
+    padding: 60px 10px;  
+
+}
+
+.caixas {
+  display: flex;       
+  padding: 20px;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  box-sizing: border-box; 
+}
+
+
+.caixinhas {
+  display: block;
+  flex: 1; 
+  min-width: 180px; 
+  background-color: #3c0000;
+  padding: 10px 15px; /* Padding uniforme e menor para o texto não quebrar feio */
+  color: white;
+  font-weight: 900;
+  font-size: 20px;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.caixinhas img { 
+  background-color: white; 
+  border-radius: 4px;      
+  width: 100%; /* CRUCIAL: Força a imagem a respeitar a largura da caixinha e não estourar */
+  height: auto; /* Mantém a proporção da imagem correta */
+  margin-top: 10px; 
+}
